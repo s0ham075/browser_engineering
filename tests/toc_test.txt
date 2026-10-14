@@ -1,0 +1,12 @@
+<html>
+<body>
+<nav id="toc">
+<ul>
+<li>Chapter 1</li>
+<li>Chapter 2</li>
+<li>Chapter 3</li>
+</ul>
+</nav>
+<p>Body content after the table of contents.</p>
+</body>
+</html>

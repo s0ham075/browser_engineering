@@ -1,0 +1,56 @@
+<html>
+<body>
+<p>Welcome to my browser</p>
+
+<h3>Inline tag tests</h3>
+
+<p><i>This sentence is italic.</i></p>
+<p><b>This sentence is bold.</b></p>
+<p><small>This sentence is small.</small></p>
+<p><big>This sentence is big.</big></p>
+
+<h3>Nesting tests</h3>
+
+<p><b>bold <i>then bold-italic</i> back to bold</b></p>
+<p><i>italic <small>italic-small</small> plain italic</i></p>
+<p><big>big <b>big-bold</b> big again</big></p>
+<p><small>small <i>small-italic</i> small again</small></p>
+
+<h3>Paragraph formatting tests</h3>
+
+<p>Words aligned right edge: one two three four five six seven eight nine ten eleven twelve
+thirteen fourteen fifteen sixteen seventeen eighteen to test word wrap.</p>
+
+<p>Line one<br>Line two (right after a br tag)<br>Line three.</p>
+
+<p>Normal paragraph after a br-heavy one.</p>
+
+<h3>List tests</h3>
+
+<ul>
+<li>First bullet item</li>
+<li>Second bullet item</li>
+<li>Third bullet item which is long enough to wrap onto another line so you can verify the bullet is beside the first line and the text indentation.</li>
+</ul>
+
+<p> sohamm </p>
+
+<div><i>Hello, </i><b>world!</b><p>So it began...</p></div>
+
+<h3>Run-in heading tests</h3>
+
+<h6>Greeting,</h6><p>this body text should flow right after the heading.</p>
+
+<h6>Second,</h6> bare text directly after a run-in heading.
+
+<p>Body text before the next run-in heading must stay its own paragraph.</p><h6>Third heading</h6><p>follows a normal paragraph.</p>
+
+<h6>Fourth heading</h6>
+
+<p>Normal paragraph, the one above should NOT merge into it if there is no following text.</p>
+
+<h6>Finally a normal standalone h6</h6>
+<p>to compare against real block headings.</p>
+
+</body>
+</html>

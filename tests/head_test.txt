@@ -1,0 +1,19 @@
+<html>
+<head>
+<title>Hidden head test</title>
+<style>
+body { background: white }
+p { color: black }
+</style>
+<script>
+console.log("this should never be visible");
+</script>
+</head>
+<body>
+<h1>Visible monitor test</h1>
+<p>If your head is hidden correctly, you should NOT see "Hidden head test",
+any CSS block content, or any JavaScript above this line.</p>
+<p>Everything below the head should render normally: the h1 above and
+the paragraphs below.</p>
+</body>
+</html>

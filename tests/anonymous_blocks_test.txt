@@ -1,0 +1,11 @@
+<html>
+<body>
+<div><i>Hello, </i><b>world!</b><p>So it began...</p></div>
+
+<div><p>Block first.</p><i>Trailing inline run</i> that must not vanish.</div>
+
+<div>Only a text run, mixed with <b>bold parts</b>, no blocks.</div>
+
+<p>Normal top-level paragraph.</p>
+</body>
+</html>
