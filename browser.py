@@ -10,8 +10,14 @@ from chap1 import URL
 from parser import Text, Element, HTMLParser
 from tkinter import BOTH
 from layout import DocumentLayout, HSTEP, VSTEP, paint_tree
+from css_parser import CSSParser, style
+import os
 
 SCROLL_STEP = 100
+
+CSS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "browser.css")
+with open(CSS_PATH) as f:
+    DEFAULT_STYLE_SHEET = CSSParser(f.read()).parse()
 # Trackpad deltas are already in pixels, so this is just a speed multiplier.
 TOUCHPAD_SPEED = 3
 
@@ -44,6 +50,8 @@ class Browser:
     def load(self, url):
         body = url.request()
         self.nodes = HTMLParser(body).parse()
+        rules = DEFAULT_STYLE_SHEET.copy()
+        style(self.nodes, rules)
         self.document = DocumentLayout(self.nodes)
         self.document.layout(self.WIDTH)
         self.display_list = []

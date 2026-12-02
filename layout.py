@@ -204,10 +204,12 @@ class BlockLayout:
     def paint(self):
         cmds = []
         node = self.node[0]
-        if len(self.node) == 1 and isinstance(node, Element) and node.tag == "pre":
-            x2, y2 = self.x + self.width, self.y + self.height
-            rect = DrawRect(self.x, self.y, x2, y2, "gray")
-            cmds.append(rect)
+        if len(self.node) == 1:
+            bgcolor = node.style.get("background-color", "transparent")
+            if bgcolor != "transparent":
+                x2, y2 = self.x + self.width, self.y + self.height
+                rect = DrawRect(self.x, self.y, x2, y2, bgcolor)
+                cmds.append(rect)
 
         if len(self.node) == 1 and isinstance(node, Element) and node.tag == "nav" and \
                 node.attributes.get("id") == "toc":
