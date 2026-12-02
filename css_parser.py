@@ -4,7 +4,6 @@ up to and including Chapter 6 (Applying User Styles),
 without exercises.
 """
 
-import wbetools
 import socket
 import ssl
 import tkinter
@@ -13,7 +12,6 @@ from parser import Element
 
 
 
-@wbetools.patchable
 def tree_to_list(tree, list):
     list.append(tree)
     for child in tree.children:
@@ -117,7 +115,6 @@ class TagSelector:
     def matches(self, node):
         return isinstance(node, Element) and self.tag == node.tag
 
-    @wbetools.js_hide
     def __repr__(self):
         return "TagSelector(tag={}, priority={})".format(
             self.tag, self.priority)
@@ -135,7 +132,6 @@ class DescendantSelector:
             node = node.parent
         return False
 
-    @wbetools.js_hide
     def __repr__(self):
         return ("DescendantSelector(ancestor={}, descendant={}, priority={})") \
             .format(self.ancestor, self.descendant, self.priority)

@@ -10,7 +10,6 @@ import socket
 import ssl
 import time
 import gzip
-import wbetools
 from pathlib import Path
 
 headers = {
@@ -194,7 +193,6 @@ class URL:
 
         return content
 
-    @wbetools.js_hide
     def __repr__(self):
         return "URL(scheme={}, host={}, port={}, path={!r})".format(
             self.scheme, self.host, self.port, self.path)
